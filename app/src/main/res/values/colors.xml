@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="gradient_start">#3DDC84</color>
+    <color name="gradient_end">#0A7E50</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D0E8D0</color>
+    <color name="icon_tint">#FFFFFF</color>
+</resources>
+
